@@ -16,4 +16,4 @@ The training was delivered through online classes and trainer demonstrations. Th
 
 ## Supporting material
 
-No contemporaneous work samples or session evidence have been confirmed for inclusion. Genuine evidence may be added to the `Evidence/` folder if it becomes available. Do not add fabricated screenshots, logs, certificates or signatures.
+No contemporaneous work samples or session evidence have been confirmed for inclusion. Genuine evidence may be added to the `Evidence/` folder if it becomes available.
