@@ -1,7 +1,6 @@
 # Cybersecurity Industrial Training Diary
 
 **Training organisation:** Sensation Software Solutions  
-**Training mode:** Online  
 **Training period:** 22 June 2026 – 30 July 2026  
 **Daily class duration:** Exactly 2 hours  
 **Scheduled training days:** 29 weekdays  
@@ -28,7 +27,3 @@ The training was delivered through online classes and trainer demonstrations. No
 ## Training schedule
 
 The training period ran from Monday, 22 June 2026 to Thursday, 30 July 2026. Saturdays and Sundays were excluded, with no additional holidays reported. At exactly two hours per weekday across 29 weekdays, the scheduled total was 58 hours.
-
-## Git history
-
-Git commit dates show when these retrospective files were uploaded to GitHub, not when the original training sessions took place. No historical commit dates have been fabricated.
